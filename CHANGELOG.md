@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-13: everything from the old WOAD QR kept
+
+- Kerry's page: "Photo: Josh Mowll" credit and the old link to Kerry's public art page.
+- How to do a Rubbing page 1: the old WOAD rubbing photo, the "What you'll need" list and "Where on the sculpture you'll find the rubbing section" (with a line added for DYESTONE).
+- Aerodrome workshop: both old photos (workshop and bug hotel); the photos page has all six old photos, including the James Terry Court install.
+- Building the Sculpture: the old sculpture picture.
+- Credits: merged with the old WOAD credits (The Hyde Group, Outreach, Constructure, Design Conformity, special thanks to Aerodrome students, James Terry Court, Croydon Placemaking, Croydon Parks Team, ACCS, Chris Henley, Josh Mowll).
+
 ## 2026-12-13: first build (WOAD + DYESTONE)
 
 - Moved the old WOAD Twine QR to the new structure, from a copy of the PORTAL build, with the content from the QR CONTENT doc (DYESTONE tab), which holds all of WOAD's content plus DYESTONE's.

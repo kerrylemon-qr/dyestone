@@ -69,9 +69,18 @@
               "text": "Hello, I’m Kerry - an artist making sculptures inspired by nature. I’ve created over 100 public artworks across the UK, rooted in local plants, animals and landscapes. Through careful research and sculptural storytelling, I invite people to notice the quiet magic of the natural world and consider how we care for it."
             },
             {
+              "type": "note",
+              "text": "Photo: Josh Mowll"
+            },
+            {
               "type": "link",
               "label": "Explore more of my work on my website",
               "url": "https://www.kerrylemon.co.uk/"
+            },
+            {
+              "type": "link",
+              "label": "See more of my public art sculptures",
+              "url": "https://www.kerrylemon.co.uk/public-art-sculpture/"
             }
           ]
         },
@@ -301,9 +310,9 @@
               "type": "image",
               "src": null,
               "alt": "",
-              "placeholder": "Rubbing.png",
+              "placeholder": "kl-woad-rubbing.jpg",
               "grid": 1,
-              "illustration": true
+              "caption": "The rubbing section is along the rim of WOAD’s bowl."
             },
             {
               "type": "heading",
@@ -320,6 +329,26 @@
             {
               "type": "text",
               "text": "To make a rubbing from WOAD or DYESTONE, you’ll just need a sheet of paper and something soft but firm to rub with - I like oil pastels or wax crayons but any pencil will also do."
+            },
+            {
+              "type": "list",
+              "ordered": false,
+              "items": [
+                "A piece of paper (thin works best)",
+                "A crayon or pencil (crayons without paper wrappers work especially well)"
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Where on the sculpture you'll find the rubbing section"
+            },
+            {
+              "type": "text",
+              "text": "Look for the raised butterfly shapes on WOAD. This is the section specially designed for rubbings. You’ll find them along the rim of the bowl, as shown in the picture at the top of the page. Gently hold your paper over any of these embossed butterflies and start rubbing to reveal their delicate details!"
+            },
+            {
+              "type": "text",
+              "text": "On DYESTONE, the purple sycamore leaves are sandblasted into the seat of the bench."
             }
           ]
         },
@@ -401,8 +430,16 @@
               "type": "image",
               "src": null,
               "alt": "",
-              "placeholder": "kl-woad-hotel.jpg",
+              "placeholder": "kl-aerodrome-5450.jpg",
               "grid": 1
+            },
+            {
+              "type": "image",
+              "src": null,
+              "alt": "",
+              "placeholder": "kl-woad-hotel.jpg",
+              "grid": 2,
+              "caption": "One of the two bug hotels built with pupils."
             },
             {
               "type": "text",
@@ -430,11 +467,6 @@
                 {
                   "src": null,
                   "alt": "",
-                  "placeholder": "kl-aerodrome-5450.jpg"
-                },
-                {
-                  "src": null,
-                  "alt": "",
                   "placeholder": "kl-aerodrome-5554.jpg"
                 },
                 {
@@ -446,6 +478,27 @@
                   "src": null,
                   "alt": "",
                   "placeholder": "kl-aerodrome-5516.jpg"
+                },
+                {
+                  "src": null,
+                  "alt": "",
+                  "placeholder": "kl-aerodrome-5644.jpg"
+                }
+              ],
+              "credit": "Photos: Chris Henley"
+            },
+            {
+              "type": "photos",
+              "photos": [
+                {
+                  "src": null,
+                  "alt": "",
+                  "placeholder": "kl-aerodrome-5635.jpg"
+                },
+                {
+                  "src": null,
+                  "alt": "",
+                  "placeholder": "james-terry-install.jpg"
                 }
               ],
               "credit": "Photos: Chris Henley"
@@ -519,6 +572,13 @@
           "title": "Building the Sculpture",
           "blocks": [
             {
+              "type": "image",
+              "src": null,
+              "alt": "",
+              "placeholder": "kl-woad-sculpture.jpg",
+              "grid": 1
+            },
+            {
               "type": "text",
               "text": "Kerry was inspired by the iconic drinking fountain at Duppas Hill and really enjoyed drawing the area’s beautiful butterfly species. Kerry is grateful to the ecologists who supported her research, especially the brilliant biodiversity records from Greenspace Information for Greater London (GiGL). If you’d like to help too, try using a plant spotting app and visit GiGL to record any new findings from Duppas Hill."
             },
@@ -535,12 +595,16 @@
   "creditsIntro": "Thank you to everyone involved in this project. Every contribution is meaningful and they are what make this work special.",
   "credits": [
     {
-      "role": "Client",
-      "name": "Formation Design & Build"
+      "role": "Clients",
+      "name": "The Hyde Group and Formation Design & Build"
     },
     {
       "role": "Mentees",
       "name": "Kamila CK, Ana-Maria Margarit and Bethany White"
+    },
+    {
+      "role": "Outreach",
+      "name": "Tori Simpson and Harry Hosker"
     },
     {
       "role": "QR team",
@@ -552,13 +616,34 @@
       "url": "https://scribblestoneinspire.com/"
     },
     {
+      "role": "Structural engineering",
+      "name": "Constructure"
+    },
+    {
+      "role": "Carbon calculations",
+      "name": "Design Conformity"
+    },
+    {
+      "role": "Special thanks to",
+      "name": "The wonderful students at Aerodrome Primary Academy"
+    },
+    {
       "role": "Additional thanks to",
-      "name": "Aerodrome Primary Academy, Croydon Mencap, Museum of Croydon, Croydon Archives, Croydon Natural History and Scientific Society, Croydon Council Community and Conservation Team Leader, Croydon Council Interim Parks Development Manager, Greenspace Information for Greater London"
+      "name": "Croydon Mencap, James Terry Court, Museum of Croydon, Croydon Archives, Croydon Natural History and Scientific Society, Croydon Placemaking, Croydon Parks Team, Association of Croydon Conservation Societies (ACCS), Croydon Council Community and Conservation Team Leader, Croydon Council Interim Parks Development Manager, Greenspace Information for Greater London (GiGL)"
+    },
+    {
+      "role": "Photography credit",
+      "name": "Chris Henley (Aerodrome workshop)",
+      "url": "https://chris-henley.co.uk/"
     },
     {
       "role": "Photography credit",
       "name": "Emma Brown",
       "url": "https://www.emmabrownphotography.com/"
+    },
+    {
+      "role": "Photo of Kerry",
+      "name": "Josh Mowll"
     }
   ],
   "handwriting": true
