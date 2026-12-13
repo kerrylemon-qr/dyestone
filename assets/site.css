@@ -1,0 +1,9 @@
+/* WOAD + DYESTONE QR: this site's theme on top of the Kerry Lemon QR design system.
+   Only override semantic tokens here (see design-system/README.md, "Theming a QR").
+   Everything else comes from design-system/tokens.css and components.css. */
+:root {
+  /* Accent for this QR: WOAD purple (Tori, 13 Dec 2026). Used for the thin outline round images and the quiz marker. */
+  --photo-grid-colour: var(--colour-woad-purple);
+  /* No photo grid on this QR (Tori, 13 Dec 2026). Delete this line to bring the grid back. */
+  --photo-grid-pattern-colour: transparent;
+}

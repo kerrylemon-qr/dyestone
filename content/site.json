@@ -1,0 +1,565 @@
+{
+  "project": {
+    "title": "WOAD",
+    "artist": "Kerry Lemon",
+    "kind": "Public sculptures",
+    "year": "Duppas Hill, Croydon",
+    "homeUrl": "https://www.kerrylemon.co.uk/"
+  },
+  "landing": {
+    "byline": "sculptures by",
+    "sculptures": [
+      {
+        "subheading": "About the sculpture · WOAD",
+        "illustration": {
+          "src": null,
+          "alt": "",
+          "placeholder": "Woad_Sculpture.png"
+        },
+        "about": "Woad is a tactile stone sculpture inspired by the historic drinking fountain at Duppas Hill. It features a series of hand-drawn butterflies native to the area, thoughtfully selected by students from the nearby Aerodrome Academy School. These delicate motifs have been sandblasted into the surface, inviting visitors to make crayon rubbings and carry home their own imprint of the work as a creative exchange between place, community and ecology."
+      },
+      {
+        "subheading": "About the sculpture · DYESTONE",
+        "illustration": {
+          "src": null,
+          "alt": "",
+          "placeholder": "Dyestone_Sculpture.png"
+        },
+        "about": "DYESTONE is a tactile circular bench that builds upon Kerry’s first artwork for the development, WOAD, which was inspired by the historic drinking fountain at Duppas Hill. The bench features a series of hand-drawn purple sycamore leaves, selected by students from Aerodrome Academy School. These delicate botanical motifs are sandblasted into the surface, inviting visitors to make crayon rubbings and take home their own imprint of the artwork, extending the experience beyond the site."
+      }
+    ],
+    "button": "Continue to the Interactive Experience"
+  },
+  "menu": {
+    "title": "Main menu",
+    "illustration": {
+      "src": "assets/img/kl-signpost.jpg",
+      "alt": "Illustration of a signpost with five painted arms in teal, lilac, light blue, navy and pink, pointing different ways, between pink bushes and white wildflowers.",
+      "placeholder": "Signpost.png",
+      "grid": 2,
+      "illustration": true
+    },
+    "intro": "This is an interactive experience to accompany the WOAD and DYESTONE sculptures. Click any of the pathways to learn more about the sculptures, artist, and surrounding nature. This experience allows us to show you all the content and material to enrich your experience of the sculptures and their story."
+  },
+  "pathways": [
+    {
+      "slug": "about-kerry",
+      "title": "About Kerry Lemon",
+      "pages": [
+        {
+          "slug": "kerry-lemon",
+          "title": "Kerry Lemon",
+          "subheading": "Artist as a Researcher",
+          "blocks": [
+            {
+              "type": "profile",
+              "photo": {
+                "src": "assets/img/kerry-lemon-profile.jpg",
+                "alt": "Kerry Lemon smiling, with short blonde hair, round red glasses and a crown of orange and red flowers.",
+                "placeholder": "Kerry_profile.png"
+              },
+              "badge": {
+                "src": "assets/img/b-corp-logo.png",
+                "alt": "Certified B Corporation Logo",
+                "placeholder": "BCorp.png"
+              }
+            },
+            {
+              "type": "text",
+              "text": "Hello, I’m Kerry - an artist making sculptures inspired by nature. I’ve created over 100 public artworks across the UK, rooted in local plants, animals and landscapes. Through careful research and sculptural storytelling, I invite people to notice the quiet magic of the natural world and consider how we care for it."
+            },
+            {
+              "type": "link",
+              "label": "Explore more of my work on my website",
+              "url": "https://www.kerrylemon.co.uk/"
+            }
+          ]
+        },
+        {
+          "slug": "public-art",
+          "title": "Public Art",
+          "subheading": "What is Public Art?",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Public art appears in shared spaces like parks, town centres or pavements, where everyone can enjoy it for free. It might be a sculpture, mural, digital work or temporary installation, often reflecting local history, people or ecology. In the UK, it's usually commissioned by councils, developers or arts organisations to help connect communities and enrich public spaces."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mentees",
+      "title": "Kerry’s Mentees",
+      "pages": [
+        {
+          "slug": "mentees",
+          "title": "Kerry’s Mentees",
+          "subheading": "Associate Artists",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Kerry voluntarily mentors an emerging artist (self identifying as femxle/neutral) local to every public art commission she undertakes. This is to leave a skills legacy in the area by supporting womxn to develop the confidence required to create monumental public realm sculpture. On this project her brilliant mentee was Kamila CK, and with new graduates; Ana-Maria Margarit and Bethany White."
+            },
+            {
+              "type": "note",
+              "text": "WOMXN / FEMXLE - The “X” signifies inclusion of trans and nonbinary womxn."
+            },
+            {
+              "type": "heading",
+              "text": "Kamila CK"
+            },
+            {
+              "type": "text",
+              "text": "Instagram: @kamila_ck_artist"
+            },
+            {
+              "type": "link",
+              "label": "Visit Kamila’s website",
+              "url": "https://www.emergingvisions.art/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "butterfly-quiz",
+      "title": "Butterfly Quiz",
+      "pages": [
+        {
+          "slug": "question-1",
+          "title": "Question 1",
+          "subheading": "In this short quiz we will look closer at the Butterfly species featured on the sculpture!",
+          "blocks": [
+            {
+              "type": "quiz",
+              "question": "Which Butterfly do you think this is?",
+              "image": {
+                "src": null,
+                "alt": "",
+                "placeholder": "butterfly-quiz-1.jpg"
+              },
+              "options": [
+                {
+                  "label": "Painted Lady",
+                  "correct": false,
+                  "verdict": "Unfortunately not... This is the Painted Lady Butterfly!",
+                  "text": "True travellers, these butterflies migrate thousands of miles from North Africa to the UK every summer. Seriously, they don’t even stop for a sandwich. Their wings are a mix of orange, black, and white, and they’re pretty much always on the move - so spotting one resting is a treat!",
+                  "image": {
+                    "src": null,
+                    "alt": "",
+                    "placeholder": "painted-lady.jpg"
+                  }
+                },
+                {
+                  "label": "Speckled Wood",
+                  "correct": false,
+                  "verdict": "Nope, you’ve bumped into the Speckled Wood Butterfly!",
+                  "text": "These butterflies love dappled sunlight and shady woodland paths. Unlike many others, they’re not big fans of open meadows. They even fight over sunny spots - tiny winged boxers, really. Found chilling in woodland glades across the UK, especially in spring and late summer.",
+                  "image": {
+                    "src": null,
+                    "alt": "",
+                    "placeholder": "speckled-wood.jpg"
+                  }
+                },
+                {
+                  "label": "Large White",
+                  "correct": true,
+                  "verdict": "Yes exactly! This is the Large White Butterfly!",
+                  "text": "Also known (somewhat unlovingly) as the “Cabbage White.” They’ve got a bit of a bad reputation with gardeners because their caterpillars snack on brassicas like it’s a buffet. But at least they've got style - those crisp white wings with bold black tips? Classic.",
+                  "image": {
+                    "src": null,
+                    "alt": "",
+                    "placeholder": "large-white.jpg"
+                  }
+                },
+                {
+                  "label": "Small Copper",
+                  "correct": false,
+                  "verdict": "Not quite... This is the Small Copper Butterfly!",
+                  "text": "Despite the name, they’re not made of metal, but they do shimmer a beautiful copper-orange in the sunlight. Tiny but feisty, they often patrol their patch like they own the place. Found across the UK, especially in grassy, flowery areas.",
+                  "image": {
+                    "src": null,
+                    "alt": "",
+                    "placeholder": "small-copper.jpg"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "slug": "question-2",
+          "title": "Question 2",
+          "subheading": "Hopefully you got question 1 correct! Don't forget - these are all butterflies that have been spotted around where you are! Try another question?",
+          "blocks": [
+            {
+              "type": "quiz",
+              "question": "Which Butterfly do you think this is?",
+              "image": {
+                "src": null,
+                "alt": "",
+                "placeholder": "butterfly-quiz-2.jpg"
+              },
+              "options": [
+                {
+                  "label": "Comma",
+                  "correct": false,
+                  "verdict": "Unfortunately not... This is the Comma Butterfly!",
+                  "text": "You’ll know it by its jagged wings and that funky little white comma shape on the underside (that’s where the name comes from). They’ve made a big comeback in the UK after declining for a while - so real recovery story. Also, they love ripe fruit. It is by far their favourite snack!",
+                  "image": {
+                    "src": null,
+                    "alt": "",
+                    "placeholder": "comma.jpg"
+                  }
+                },
+                {
+                  "label": "Meadow Brown",
+                  "correct": true,
+                  "verdict": "Yes exactly! This is the Meadow Brown Butterfly!",
+                  "text": "Super common in the UK - probably one of the butterflies you’ve seen the most without even realising. Brown with orange splashes on the wings, they’re chill and fluttery, often seen in meadows, fields, and even roadside verges. Not flashy, but dependable and a big player in UK's ecosystems.",
+                  "image": {
+                    "src": null,
+                    "alt": "",
+                    "placeholder": "meadow-brown.jpg"
+                  }
+                },
+                {
+                  "label": "Orange Tip",
+                  "correct": false,
+                  "verdict": "Nope! This is the Orange Tip Butterfly!",
+                  "text": "The males sport unmistakable bright orange wingtips (the females don’t, just to keep things interesting). They’re one of the first signs of spring in the UK, zipping around hedgerows and meadows. Fun fact: their caterpillars are sneaky and cannibalistic.",
+                  "image": {
+                    "src": null,
+                    "alt": "",
+                    "placeholder": "orange-tip.jpg"
+                  }
+                },
+                {
+                  "label": "Peacock",
+                  "correct": false,
+                  "verdict": "Oops, not who you thought... This is the Peacock Butterfly!",
+                  "text": "Wow, those eye spots on the wings? They’re not just for show. They actually scare off predators like birds who think they’re being stared down by something bigger. These butterflies are also one of the few that hibernate in the UK, sometimes waking up indoors mid-winter and panicking everyone.",
+                  "image": {
+                    "src": null,
+                    "alt": "",
+                    "placeholder": "peacock.jpg"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "slug": "well-done",
+          "title": "Fantastic!",
+          "subheading": "Butterfly Quiz",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Hopefully you learned something you didn't know about butterflies and remember... all of these are local species so keep your eyes peeled!"
+            },
+            {
+              "type": "text",
+              "text": "If you want to learn about some of the insects that you can see around the site.. look no further! Download these beautiful bug profiles and get hunting! These are all insects that have been spotted here recently."
+            },
+            {
+              "type": "link",
+              "label": "Download the bug profiles (PDF)",
+              "url": "assets/pdf/bug-profiles.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "purple-sycamore",
+      "title": "Purple Sycamore",
+      "pages": [
+        {
+          "slug": "purple-sycamore",
+          "title": "Purple Sycamore",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Purple sycamores were chosen by the pupils in response to the mature trees growing in nearby Duppas Hill Park, creating a direct botanical connection between the artwork and its surrounding landscape. This distinctive form of sycamore is especially striking for the rich purple tones on the undersides of its leaves, which shift in colour as they move in the light and wind. Its large, sculptural leaves and strong branching veins also create beautiful natural patterns, making it particularly well suited to drawing, sandblasting and rubbing. By focusing on a tree already rooted in the local landscape, the artwork encourages people to notice and value the overlooked botanical character of the place."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "rubbing",
+      "title": "How to do a Rubbing",
+      "pages": [
+        {
+          "slug": "what-is-a-rubbing",
+          "title": "How to do a Rubbing",
+          "subheading": "This activity is a fun, interactive way to get closer to the sculpture and produce a beautiful drawing at the end. It is a chance to get to know the patterns and geometry of the beautiful leaves.",
+          "blocks": [
+            {
+              "type": "image",
+              "src": null,
+              "alt": "",
+              "placeholder": "Rubbing.png",
+              "grid": 1,
+              "illustration": true
+            },
+            {
+              "type": "heading",
+              "text": "What is a rubbing?"
+            },
+            {
+              "type": "text",
+              "text": "A rubbing is a simple, tactile way to capture the texture of a surface by placing a sheet of paper over it and gently rubbing with a crayon, pencil or graphite block. It reveals the raised or engraved lines beneath – almost like a drawing made by touch."
+            },
+            {
+              "type": "heading",
+              "text": "What you'll need"
+            },
+            {
+              "type": "text",
+              "text": "To make a rubbing from WOAD or DYESTONE, you’ll just need a sheet of paper and something soft but firm to rub with - I like oil pastels or wax crayons but any pencil will also do."
+            }
+          ]
+        },
+        {
+          "slug": "steps",
+          "title": "How to do a Rubbing",
+          "subheading": "Ready to reveal some of nature's beauty? Follow these easy steps and become a rubbing expert in no time!",
+          "blocks": [
+            {
+              "type": "image",
+              "src": null,
+              "alt": "",
+              "placeholder": "Rubbing.png",
+              "grid": 2,
+              "illustration": true
+            },
+            {
+              "type": "heading",
+              "text": "Step 1: Find the Butterflies and Leaves"
+            },
+            {
+              "type": "text",
+              "text": "Look closely at the sculptures. Can you spot the butterflies along the rim of WOAD’s bowl, and the purple sycamore leaves on the DYESTONE bench? That’s your special rubbing zone!"
+            },
+            {
+              "type": "heading",
+              "text": "Step 2: Get Your Paper Ready"
+            },
+            {
+              "type": "text",
+              "text": "Take your thin piece of paper and gently place it flat over one of the designs on the sandblasted stone."
+            },
+            {
+              "type": "heading",
+              "text": "Step 3: Grab a Crayon or Pencil"
+            },
+            {
+              "type": "text",
+              "text": "Use a crayon (with the wrapper off!) or a pencil. Hold it sideways so you’re rubbing with the flat edge, not the tip."
+            },
+            {
+              "type": "heading",
+              "text": "Step 4: Start Rubbing!"
+            },
+            {
+              "type": "text",
+              "text": "Gently rub over the paper in even strokes. Watch as the shape of a butterfly’s wings or a leaf’s veins gradually emerges, like a hidden treasure revealing itself."
+            },
+            {
+              "type": "heading",
+              "text": "Step 5: Admire Your Artwork"
+            },
+            {
+              "type": "text",
+              "text": "Ta-da! You’ve created a beautiful rubbing. Each one will have its own unique details and texture, just like the butterflies and trees themselves!"
+            },
+            {
+              "type": "heading",
+              "text": "Bonus Tip"
+            },
+            {
+              "type": "text",
+              "text": "Try using different coloured crayons for an extra splash of nature-inspired creativity, or layer your rubbings for a cool collage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "community",
+      "title": "Community Engagement",
+      "pages": [
+        {
+          "slug": "aerodrome-workshop",
+          "title": "Aerodrome Workshop",
+          "subheading": "23rd April 2025",
+          "blocks": [
+            {
+              "type": "image",
+              "src": null,
+              "alt": "",
+              "placeholder": "kl-woad-hotel.jpg",
+              "grid": 1
+            },
+            {
+              "type": "text",
+              "text": "As part of my WOAD sculpture commission for Croydon, I worked with Aerodrome Primary Academy and designers Tori Simpson and Harry Hosker. Pupils voted to choose a native species from nearby Duppas Hill to feature in the sculpture (butterflies won - symbolising transformation)."
+            },
+            {
+              "type": "text",
+              "text": "We also built two large-scale bug hotels with students: one for the school and one gifted to a local care home, creating a shared legacy of care and connection."
+            },
+            {
+              "type": "link",
+              "label": "Learn how to make a bug hotel (PDF)",
+              "url": "assets/pdf/bug-hotel-guide.pdf"
+            }
+          ]
+        },
+        {
+          "slug": "aerodrome-photos",
+          "title": "Aerodrome Workshop Photos",
+          "subheading": "23rd April 2025",
+          "blocks": [
+            {
+              "type": "photos",
+              "photos": [
+                {
+                  "src": null,
+                  "alt": "",
+                  "placeholder": "kl-aerodrome-5450.jpg"
+                },
+                {
+                  "src": null,
+                  "alt": "",
+                  "placeholder": "kl-aerodrome-5554.jpg"
+                },
+                {
+                  "src": null,
+                  "alt": "",
+                  "placeholder": "kl-aerodrome-5331.jpg"
+                },
+                {
+                  "src": null,
+                  "alt": "",
+                  "placeholder": "kl-aerodrome-5516.jpg"
+                }
+              ],
+              "credit": "Photos: Chris Henley"
+            },
+            {
+              "type": "text",
+              "text": "All images are credited to Chris Henley."
+            },
+            {
+              "type": "link",
+              "label": "Chris Henley’s website",
+              "url": "https://chris-henley.co.uk/"
+            }
+          ]
+        },
+        {
+          "slug": "croydon-mencap",
+          "title": "Croydon Mencap Workshop",
+          "subheading": "23rd April 2025",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Kerry also delivered the clay workshop with adults at Croydon Mencap, using the session to explore how the bench could be made more tactile, comfortable and accessible. Participants highlighted the value of recognisable plant motifs with strong veins, repetition and clear outlines, alongside regular rubbing zones, a familiar seat height, a broad stable surface and softly rounded edges. The workshop also reinforced the importance of offering different ways to engage with the artwork, from sitting and socialising to touching, making rubbings, looking closely at the drawings or simply moving around the form. Participants responded particularly positively to the warm terracotta colour, which helped inform the final material character of the bench."
+            }
+          ]
+        },
+        {
+          "slug": "croydon-mencap-photos",
+          "title": "Croydon Mencap Workshop Photos",
+          "subheading": "23rd April 2025",
+          "blocks": [
+            {
+              "type": "photos",
+              "photos": [
+                {
+                  "src": null,
+                  "alt": "",
+                  "placeholder": "mencap-1.jpg"
+                },
+                {
+                  "src": null,
+                  "alt": "",
+                  "placeholder": "mencap-2.jpg"
+                },
+                {
+                  "src": null,
+                  "alt": "",
+                  "placeholder": "mencap-3.jpg"
+                },
+                {
+                  "src": null,
+                  "alt": "",
+                  "placeholder": "mencap-4.jpg"
+                }
+              ]
+            },
+            {
+              "type": "placeholder",
+              "text": "Photos from the Croydon Mencap workshop, from Kerry’s Drive folder."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "building-the-sculpture",
+      "title": "Building the Sculpture",
+      "pages": [
+        {
+          "slug": "building-the-sculpture",
+          "title": "Building the Sculpture",
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Kerry was inspired by the iconic drinking fountain at Duppas Hill and really enjoyed drawing the area’s beautiful butterfly species. Kerry is grateful to the ecologists who supported her research, especially the brilliant biodiversity records from Greenspace Information for Greater London (GiGL). If you’d like to help too, try using a plant spotting app and visit GiGL to record any new findings from Duppas Hill."
+            },
+            {
+              "type": "link",
+              "label": "Record a sighting with GiGL",
+              "url": "https://www.gigl.org.uk/submit-a-record/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "creditsIntro": "Thank you to everyone involved in this project. Every contribution is meaningful and they are what make this work special.",
+  "credits": [
+    {
+      "role": "Client",
+      "name": "Formation Design & Build"
+    },
+    {
+      "role": "Mentees",
+      "name": "Kamila CK, Ana-Maria Margarit and Bethany White"
+    },
+    {
+      "role": "QR team",
+      "name": "Tori Simpson and Harry Hosker"
+    },
+    {
+      "role": "Fabricators",
+      "name": "Scribble Stone Inspire",
+      "url": "https://scribblestoneinspire.com/"
+    },
+    {
+      "role": "Additional thanks to",
+      "name": "Aerodrome Primary Academy, Croydon Mencap, Museum of Croydon, Croydon Archives, Croydon Natural History and Scientific Society, Croydon Council Community and Conservation Team Leader, Croydon Council Interim Parks Development Manager, Greenspace Information for Greater London"
+    },
+    {
+      "role": "Photography credit",
+      "name": "Emma Brown",
+      "url": "https://www.emmabrownphotography.com/"
+    }
+  ],
+  "handwriting": true
+}
